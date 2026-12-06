@@ -1,0 +1,30 @@
+Material        : Phosphor bronze C51900 (CuSn6), H04 temper
+                  E = 110 GPa, nu = 0.34, Sy = 586 MPa
+Width           : b = 1.00 mm
+Deflection      : 0.30 ± 0.05 mm
+Requirements    : F >= 0.5 N at delta_min, sigma <= Sy/1.25 = 469 MPa at delta_max
+
+Mesh convergence (baseline L = 5.00 mm, h = 0.25 mm, delta = 0.30 mm):
+  beam theory : F = 1.0312 N,  sigma_root = 495.0 MPa
+     410 dofs : F = 1.0330 N,  sigma_root = 500.3 MPa,  raw corner = 501 MPa
+     854 dofs : F = 1.0317 N,  sigma_root = 493.6 MPa,  raw corner = 503 MPa
+    1458 dofs : F = 1.0312 N,  sigma_root = 494.6 MPa,  raw corner = 507 MPa
+    3146 dofs : F = 1.0307 N,  sigma_root = 495.0 MPa,  raw corner = 518 MPa
+    5474 dofs : F = 1.0306 N,  sigma_root = 494.7 MPa,  raw corner = 531 MPa
+   12050 dofs : F = 1.0304 N,  sigma_root = 494.6 MPa,  raw corner = 556 MPa
+   21186 dofs : F = 1.0304 N,  sigma_root = 494.6 MPa,  raw corner = 580 MPa
+
+Validation over 442 designs (L/h = 8..47):
+  force  : FEA - beam = -1.00 .. +0.03 %
+  stress : FEA - beam = -1.04 .. +0.06 %
+
+Sweep           : 442 FEA runs in 11.9 s
+Feasible designs: 40 / 442
+
+Selected design (largest worst-case margin):
+  L = 7.00 mm, h = 0.32 mm
+  F at delta_min     = 0.66 N   (margin 1.31)
+  sigma at delta_max = 377 MPa (margin 1.24)
+  F at delta_nom     = 0.79 N
+
+Total run time  : 13.3 s
