@@ -1,8 +1,4 @@
 %RUN_SWEEP  Automated design study in MATLAB (PDE Toolbox version).
-%   Sweeps length L and thickness h, one FEA per design at unit deflection
-%   (linear model: results scale with delta), checks the requirements with
-%   deflection tolerance, writes a CSV and draws the design map.
-%   Python reference: ../python/run_all.py (produced the README results).
 clear; clc;
 mat = material_cusn6();
 b = 1.0;                                    % mm, width
